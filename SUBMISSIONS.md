@@ -14,7 +14,10 @@
 | 8 | 4 | [PR 5](https://github.com/Mixmeme228/ai-engineering-course/pull/5) | Оценка, перебор и конфликт версий выполнены, ошибки судьи описаны |
 | 9 | 5 | [PR 6](https://github.com/Mixmeme228/ai-engineering-course/pull/6) | LCEL и реальный прогон выполнены |
 | 10 | 5 | [PR 6](https://github.com/Mixmeme228/ai-engineering-course/pull/6) | Память и маршрутизация выполнены |
+| 11–12 | 6 | [PR 7](https://github.com/Mixmeme228/ai-engineering-course/pull/7) | MCP и восемь сценариев, ссылки в комментариях |
+| 13–14 | 7 | [PR 8](https://github.com/Mixmeme228/ai-engineering-course/pull/8) | Агент и пять проверок, ссылки в комментариях |
+| 15 | 8 | [Проект](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work/module_08) | Отправлен 13 декабря 2026 года, ожидает проверки и живой защиты |
 
 PR 1 и PR 2 оставлены черновиками, чтобы не представлять заблокированные пункты полностью завершёнными. HuggingFace возвращает 402 Payment Required при нулевом балансе; пользователь выбрал не пополнять счёт. Сами ключи находятся только в локальном .env.
 
-Полный собранный комплект: [ветка course-work](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work). В PR находятся независимые папки модулей; общие логи и проверки — в main. Остальные уроки пока закрыты расписанием курса.
+Полный собранный комплект: [ветка course-work](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work). В PR находятся независимые папки модулей; общие логи и проверки — в main.
