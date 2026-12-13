@@ -1,0 +1,34 @@
+[
+  {
+    "step": 1,
+    "allowed": [
+      "status"
+    ],
+    "choice": "search",
+    "tokens": 79
+  },
+  {
+    "tool": "search",
+    "result": []
+  },
+  {
+    "step": 2,
+    "allowed": [
+      "status"
+    ],
+    "choice": "status",
+    "tokens": 89
+  },
+  {
+    "tool": "status",
+    "args": {
+      "code": "PUMP-99"
+    },
+    "result": {
+      "error": "Код не найден в реестре"
+    }
+  },
+  {
+    "decision": "Код не найден в реестре. Уточните код."
+  }
+]
