@@ -1,6 +1,10 @@
-# ИИ в ПромТехе — задания занятий 1–10
+# ИИ в ПромТехе — занятия 1–15
 
-Выполнены обязательные TODO модулей 00–05 и реальные прогоны GigaChat. Полный комплект находится в [ветке course-work](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work); main содержит общий базис для отдельных Pull Request модулей.
+[Финальный проект и запуск](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work/module_08) · [Результаты по урокам](SUBMISSIONS.md)
+
+Из папки module_08 выполните `python -m pip install -r requirements.txt`, задайте GIGACHAT_CREDENTIALS в локальном .env и запустите `python shift.py`. Сервер MCP стартует автоматически. Примеры A–H сохранены в outbox/demo.
+
+Выполнены обязательные TODO модулей 00–07 и реальные прогоны GigaChat. Полный комплект находится в [ветке course-work](https://github.com/Mixmeme228/ai-engineering-course/tree/course-work); main содержит общий базис для отдельных Pull Request модулей.
 
 Два пункта остались внешне заблокированы: ответ HuggingFace и успешное переключение на него. Ключ настроен, но API отвечает **402 Payment Required**, баланс аккаунта **$0.00**. Пользователь выбрал зафиксировать блокировку без пополнения. Сравнение двух успешных ответов и настоящий успешный fallback не выданы за выполненные.
 
